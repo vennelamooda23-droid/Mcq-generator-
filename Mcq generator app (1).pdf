@@ -1,0 +1,823 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 2147
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 18 Tf
+20.6999999999999993 TL
+0 g
+235.8999999999999488 785.1970866141732586 Td
+(Project Report) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 742.6774015748030706 Td
+(Title of Project:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 711.4962992125983874 Td
+(Mcq generator app) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 667.559291338582625 Td
+(Name of the Innovator:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 636.3781889763779418 Td
+(Mooda vennela) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 592.4411811023621794 Td
+(Start Date:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 561.2600787401574962 Td
+(12/03/2026) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 517.3230708661417339 Td
+(End Date:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 486.1419685039369369 Td
+(17/03/2026) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 442.2049606299212314 Td
+(Day 1: Empathise & Define) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 408.1892125984251152 Td
+(Step 1: Understanding the Need) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 362.8348818897637216 Td
+(Which problem am I trying to solve?) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 331.6537795275589815 Td
+(Many students and teachers need multiple-choice questions \(MCQs\) for studying, practicing) Tj
+T* (exams, and preparing tests. Creating MCQs manually takes a lot of time and effort. Teachers often) Tj
+T* (struggle to quickly generate good questions, and students may not always find enough practice) Tj
+T* (material for different subjects.) Tj
+T* (Therefore, there is a need for a simple tool that can quickly generate MCQs from given topics or) Tj
+T* (content. An MCQ Generator app can help teachers create quizzes easily and help students) Tj
+T* (practice more efficiently.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 194.1734645669290558 Td
+(Who is affected by this problem?) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 3094
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 785.1970866141732586 Td
+(Students – They often need many MCQs to practice for exams but may not find enough questions) Tj
+T* (for different subjects and topics.) Tj
+T* (Teachers – Teachers spend a lot of time creating MCQ questions for tests, assignments, and) Tj
+T* (quizzes.) Tj
+T* (Educational Institutions – Schools, colleges, and coaching centers need quick ways to create) Tj
+T* (quizzes and assessments for students.) Tj
+T* (Online Learners – People studying through online courses also need practice questions to test their) Tj
+T* (knowledge.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 632.1262204724408775 Td
+(How did I find out about this?) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 600.9451181102361943 Td
+(Interviews, Observation) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 557.0081102362204319 Td
+(Step 2: Problem Statement) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 525.827007874015635 Td
+(Students and teachers need multiple-choice questions \(MCQs\) for studying, practice, and exams.) Tj
+T* (However, creating MCQs manually takes a lot of time and effort. There is a need for a simple and) Tj
+T* (fast tool that can generate MCQs automatically from a given topic or content to help students) Tj
+T* (practice better and help teachers create quizzes easily.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 435.1183464566928478 Td
+(Why is this problem important to solve?) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 403.9372440944881077 Td
+(This problem is important because students need regular practice to prepare well for exams, and) Tj
+T* (MCQs are one of the most common ways to test knowledge. Creating MCQs manually takes a lot) Tj
+T* (of time for teachers and may limit the number of practice questions available for students. An MCQ) Tj
+T* (Generator app can save time, provide more practice questions, and make learning and assessment) Tj
+T* (easier and faster. ) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 297.6380314960629221 Td
+(Take-home task insights:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 266.4569291338582389 Td
+(Students need more MCQ practice to improve their exam preparation.) Tj
+T* (Teachers spend a lot of time creating MCQ questions manually.) Tj
+T* (There is a need for a quick and easy tool to generate MCQs automatically.) Tj
+T* (An MCQ Generator app can save time and make learning and testing more efficient. ) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 175.748267716535338 Td
+(Day 2: Ideate) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 141.7325196850392786 Td
+(Step 3: List at least 5 different solutions:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 110.5514173228345953 Td
+(1. Create a mobile app that helps users solve the problem by providing easy tools, reminders, and) Tj
+T* (useful information.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 3081
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 785.1970866141732586 Td
+(2. Develop a website/platform where people can share resources, tips, and solutions related to the) Tj
+T* (problem.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 739.8427559055118081 Td
+(3. Design a smart device or tool that automatically helps reduce or manage the problem.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 710.0789763779526993 Td
+(4. Organize community programs or awareness campaigns to educate people and encourage) Tj
+T* (better habits.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 664.7246456692912489 Td
+(5. Use AI or data analysis to predict issues and give early suggestions or alerts) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 620.7876377952754865 Td
+(Step 4: My favourite solution:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 589.6065354330708033 Td
+(The best solution chosen from the five ideas is Solution 1 – Creating a mobile app that helps users) Tj
+T* (easily access tools, information, and reminders to solve the problem efficiently.) Tj
+T* (This solution was selected because it is easy to use, accessible to many people, and can provide) Tj
+T* (quick support anytime through a smartphone) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 498.8978740157479592 Td
+(Step 5: Why am I choosing this solution?) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 467.716771653543276 Td
+(This solution was selected because it is simple, effective, and easy for many people to use. A) Tj
+T* (mobile app can reach a large number of users and provide quick access to information, tools, and) Tj
+T* (reminders anytime. It is also cost-effective and scalable, meaning it can be improved and updated) Tj
+T* (over time to help solve the problem better.) Tj
+T* (If you want, I can also help you write the next sections like **“Target Users”, “Expected Impact”, or) Tj
+T* (“Prototype Idea.) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 345.8270078740156919 Td
+(Day 3: Prototype & Test) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 311.8112598425195756 Td
+(Step 6: What will my solution look like?) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 280.6301574803148924 Td
+(Prototype Description:) Tj
+T* (The prototype is a basic version of the mobile app that shows how the solution will work. It includes) Tj
+T* (simple screens such as a home page, information section, and reminder/notification feature to help) Tj
+T* (users manage the problem easily.) Tj
+T* (The prototype may be created using simple sketches, wireframes, or a digital mock-up to) Tj
+T* (demonstrate the app’s design and main functions before building the full version. This helps test the) Tj
+T* (idea, collect feedback from users, and improve the solution.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 143.1498425196849666 Td
+(What AI tools will I need?) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 3194
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 785.1970866141732586 Td
+(ChatGPT – To generate ideas, write content, and provide guidance for developing the solution.) Tj
+T* (Figma – To design the prototype and create app wireframes or UI layouts.) Tj
+T* (Canva – To create visuals, presentations, and design elements for the project.) Tj
+T* (Google Teachable Machine – To build simple AI models without coding if the project requires basic) Tj
+T* (AI features.) Tj
+T* (TensorFlow – To develop and integrate AI or machine learning features in the application.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 663.3073228346456744 Td
+(Selected AI tools:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 632.1262204724408775 Td
+(1. Tool 1: ChatGPT – Used to generate ideas, write content, and assist in planning the project.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 602.3624409448818824 Td
+(2. Tool 2: Figma – Used to design the prototype and create the app interface \(UI\).) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 572.5986614173227736 Td
+(3. Tool 3: Canva – Used to create visuals, graphics, and presentation materials.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 542.8348818897636647 Td
+(4. Tool 4: Google Teachable Machine – Used to build simple AI models without coding.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 513.0711023622046696 Td
+(5. Tool 5: TensorFlow – Used to develop and integrate machine learning features in the solution.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 469.1340944881889072 Td
+(Step 7: Test - Getting Feedback) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 423.7797637795275136 Td
+(Who did I share my solution with?) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 392.5986614173227736 Td
+(The prototype was tested by classmates, teachers, and a few potential users to check how well the) Tj
+T* (solution works. They tried the prototype, shared their opinions, and provided feedback to help) Tj
+T* (improve the design and features.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 317.480551181102328 Td
+(What works well:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 286.2994488188975311 Td
+(The prototype design is simple and easy to understand.) Tj
+T* (Users can navigate the app without confusion.) Tj
+T* (The main features work clearly in the prototype.) Tj
+T* (The idea is useful and practical for solving the problem.) Tj
+T* (Testers found the solution helpful and easy to use.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 180.0002362204724022 Td
+(What needs improvement:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 148.8191338582676053 Td
+(The prototype design is simple and easy to understand.) Tj
+T* (Users can navigate the app without confusion.) Tj
+T* (The main features work clearly in the prototype.) Tj
+T* (The idea is useful and practical for solving the problem.) Tj
+T* (Testers found the solution helpful and easy to use.) Tj
+ET
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 2864
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0 g
+56.6929133858267775 785.1970866141732586 Td
+(Day 4: Showcase) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 751.1813385826771992 Td
+(Step 8: Final Project Title:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 720.0002362204724022 Td
+( F i n a l   P r o j e c t   T i t l e :   “ S m a r t   A I   A s s i s t a n t   M o b i l e   A p p   f o r   S o l v i n g   E v e r y d a y   P r o b l e m s ”  Ø=Þ€) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 676.0632283464566399 Td
+(1-Minute Pitch Summary:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 644.8821259842519567 Td
+(Our project is a Smart AI Assistant Mobile App designed to help users solve everyday problems) Tj
+T* (quickly and easily. Many people struggle to find the right information or tools when they need help.) Tj
+T* (Our app provides simple guidance, reminders, and useful suggestions using AI technology.) Tj
+T* (The app is designed to be easy to use, accessible, and helpful for many users. We created a) Tj
+T* (prototype and tested it with classmates and teachers, and the feedback was positive. With further) Tj
+T* (development, this solution can help people save time, stay organized, and make better decisions in) Tj
+T* ( d a i l y   l i f e .  Ø=Þ€) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 507.4018110236219741 Td
+(Step 9: Reflections) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 462.0474803149605805 Td
+(What did I enjoy the most?) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 430.8663779527558404 Td
+(enjoyed creating ideas and designing the prototype for the project. It was exciting to think about) Tj
+T* (how technology and AI can help solve real problems. I also liked testing the solution and getting) Tj
+T* (feedback from others, which helped improve the project. Working through each step made the) Tj
+T* ( p r o j e c t   c r e a t i v e ,   f u n ,   a n d   a   g r e a t   l e a r n i n g   e x p e r i e n c e .  Ø=Þ€) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 340.1577165354329964 Td
+(What was my biggest challenge?) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 308.9766141732283131 Td
+(The biggest challenge was turning the idea into a working prototype. It was sometimes difficult to) Tj
+T* (decide which features to include and how to design the app so that it is simple and easy for users) Tj
+T* (to understand. However, through testing and feedback, the design and ideas were improved.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0 g
+56.6929133858267775 233.8585039370077538 Td
+(Project Link:) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+56.6929133858267775 202.6774015748030706 Td
+(quickmcq.lovable.app) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R ]
+/Count 5
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 13 0 R
+/F2 14 0 R
+/F3 15 0 R
+/F4 16 0 R
+/F5 17 0 R
+/F6 18 0 R
+/F7 19 0 R
+/F8 20 0 R
+/F9 21 0 R
+/F10 22 0 R
+/F11 23 0 R
+/F12 24 0 R
+/F13 25 0 R
+/F14 26 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+27 0 obj
+<<
+/Producer (jsPDF 4.2.0)
+/CreationDate (D:20260316152302+05'30')
+>>
+endobj
+28 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000015345 00000 n 
+0000017192 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000002351 00000 n 
+0000002488 00000 n 
+0000005634 00000 n 
+0000005771 00000 n 
+0000008904 00000 n 
+0000009042 00000 n 
+0000012289 00000 n 
+0000012428 00000 n 
+0000015427 00000 n 
+0000015553 00000 n 
+0000015684 00000 n 
+0000015818 00000 n 
+0000015956 00000 n 
+0000016080 00000 n 
+0000016209 00000 n 
+0000016341 00000 n 
+0000016477 00000 n 
+0000016605 00000 n 
+0000016732 00000 n 
+0000016861 00000 n 
+0000016994 00000 n 
+0000017096 00000 n 
+0000017445 00000 n 
+0000017531 00000 n 
+trailer
+<<
+/Size 29
+/Root 28 0 R
+/Info 27 0 R
+/ID [ <14D099BD3842BA9924D456DC8D7BFA7D> <14D099BD3842BA9924D456DC8D7BFA7D> ]
+>>
+startxref
+17635
+%%EOF
